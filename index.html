@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Roshan Portfolio</title>
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background: #0f172a;
+            color: white;
+        }
+
+        nav {
+            background: #020617;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 10px;
+            text-decoration: none;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px;
+            background: #1e293b;
+        }
+
+        section {
+            padding: 20px;
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 15px;
+            margin: 10px 0;
+        }
+
+        img {
+            width: 120px;
+            border-radius: 50%;
+        }
+
+        .gallery img {
+            width: 150px;
+            border-radius: 10px;
+            margin: 5px;
+        }
+
+        button {
+            padding: 10px;
+            margin-top: 10px;
+            cursor: pointer;
+        }
+
+        .light {
+            background: white;
+            color: black;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<!-- HEADER -->
+<header>
+    <!-- Profile Picture -->
+    <img src="profile.jpg" alt="Profile">
+
+    <h1>Roshan</h1>
+    <p>Student | Future Engineer</p>
+    <button onclick="toggleMode()">Toggle Theme</button>
+</header>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2>About Me</h2>
+    <div class="card">
+        <p>
+            I am a student from Nepal preparing for NEB exams.
+            I am interested in Civil Engineering and IT.
+            When I'm not studying for my board exams (working toward that **3.2 GPA** goal!), I am a digital creator. 
+            I run the YouTube channel **PHSYCO GAMER**, where I explore the creative side of gaming and video production. 
+            From mastering C programming to designing web systems with PHP, I am constantly evolving my technical stack.
+        </p>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+    <h2>Projects</h2>
+    <div class="card">
+        <p>• Library Management System (C)</p>
+        <p>• E-commerce Website (PHP)</p>
+    </div>
+</section>
+
+<!-- GALLERY (NEW SECTION WITH MULTIPLE IMAGES) -->
+<section id="gallery">
+    <h2>Gallery</h2>
+    <div class="card gallery">
+
+        <!-- Add your images here -->
+        <img src="photo1.jpg" alt="Photo 1">
+        <img src="photo2.jpg" alt="Photo 2">
+        <img src="photo3.jpg" alt="Photo 3">
+        <img src="photo4.jpg" alt="Photo 4">
+        <img src="photo5.jpg" alt="Photo 5">
+
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2>Contact</h2>
+    <div class="card">
+        <p>Phone: +9779810209168</p>
+        <p>Email: betterstudymfrr.com</p>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer style="text-align:center; padding:10px; background:#020617;">
+    <p>© 2026 Roshan</p>
+</footer>
+
+<script>
+function toggleMode() {
+    document.body.classList.toggle("light");
+}
+</script>
+
+</body>
+</html>
